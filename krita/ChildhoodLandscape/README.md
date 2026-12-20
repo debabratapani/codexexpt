@@ -19,3 +19,4 @@ xvfb-run -a krita ChildhoodLandscape.ora --export --export-filename ChildhoodLan
 ```
 
 The checked-in KRA is ready to open directly in Krita.
+Test entry
